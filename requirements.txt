@@ -1,0 +1,18 @@
+# COZYREAD Project Requirements
+
+## Server Requirements
+- PHP >= 7.4
+- MySQL or MariaDB >= 5.7
+- Apache or Nginx
+
+## PHP Extensions
+- mysqli
+- session
+- json
+- mbstring
+
+## Third-party Assets (included via CDN)
+- Bootstrap 5.2.3
+- Boxicons 2.1.4
+- JQuery 3.6.0
+- FontAwesome (for some icons)
