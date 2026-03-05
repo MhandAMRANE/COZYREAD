@@ -1,8 +1,8 @@
-# 📚 COZYREAD - Online Bookstore
+#  COZYREAD - Online Bookstore
 
 **COZYREAD** is a modern e-commerce platform dedicated to book lovers. It features a responsive design, product management, and a secure shopping experience.
 
-## 🚀 Features
+##  Features
 
 - **Storefront**: Browse best-sellers, new arrivals, and special promotions.
 - **Shopping Cart**: Easy-to-use cart system for seamless purchasing.
@@ -10,13 +10,13 @@
 - **Admin Dashboard**: Manage categories, products, and users efficiently.
 - **Responsive UI**: Optimized for all devices using Bootstrap and custom CSS.
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Frontend**: HTML5, CSS3, JavaScript, Bootstrap, Boxicons.
 - **Backend**: PHP (7.4+ recommended).
 - **Database**: MySQL/MariaDB.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 COZYREAD/
@@ -28,7 +28,7 @@ COZYREAD/
 └── shop.php        # Main store page
 ```
 
-## ⚙️ Installation
+##  Installation
 
 1.  **Clone the repository**:
     ```bash
@@ -41,5 +41,5 @@ COZYREAD/
     - Place the project folder in your local server directory (e.g., `htdocs` for XAMPP).
     - Access via `http://localhost/COZYREAD`.
 
-## 📄 License
+##  License
 This project is for educational purposes.
